@@ -1,0 +1,103 @@
+/* Reset CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.form-register {
+  width: 298px;
+}
+
+.logo-register {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.logo-register img {
+  height: 42.55px;
+  width: 150px;
+}
+
+.form-title {
+  font-size: 26.8px;
+  line-height: 33.6px;
+  font-weight: 400;
+  color: #212529;
+  margin-bottom: 17.59px;
+}
+
+.input-group {
+  margin-bottom: 11px;
+}
+
+.input {
+  height: 56px;
+  border: 1px solid #dee2e6;
+  width: 100%;
+  outline: none;
+  padding: 0 13px;
+}
+
+.input:first-child {
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+  border-bottom-width: 0px;
+}
+
+.input:last-child {
+  border-bottom-left-radius: 6px;
+  border-bottom-right-radius: 6px;
+  border-top-width: 0px;
+}
+
+.error {
+  color: #e8132a;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.redirect-login {
+  font-weight: 400;
+  line-height: 24px;
+  margin-bottom: 16px;
+}
+
+.redirect-login a {
+  color: #0d6efd;
+}
+
+.button-register {
+  height: 42px;
+  width: 100%;
+  border: 1px solid transparent;
+  outline: none;
+  background-color: #0d6efd;
+  color: #ffffff;
+  border-radius: 6px;
+  margin-bottom: 48px;
+}
+
+.button-register:hover {
+  cursor: pointer;
+  opacity: 0.8;
+  transition: all 1s linear;
+}
+
+.copyright {
+  font-weight: 400px;
+  color: #212529bf;
+}
