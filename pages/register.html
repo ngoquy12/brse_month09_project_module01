@@ -8,7 +8,7 @@
   </head>
   <body>
     <div class="form-container">
-      <form class="form-register">
+      <form class="form-register" id="form-register">
         <!-- Logo của form đăng ký -->
         <div class="logo-register">
           <img src="../public/images/trello-logo.png" alt="Logo form đăng lý" />
@@ -18,13 +18,30 @@
 
         <!-- Các ô input -->
         <div class="input-group">
-          <input placeholder="Email address" class="input" type="text" />
-          <input placeholder="Username" class="input" type="text" />
-          <input placeholder="Password" class="input" type="password" />
+          <input
+            id="email"
+            placeholder="Email address"
+            class="input"
+            type="text"
+          />
+          <input
+            id="username"
+            placeholder="Username"
+            class="input"
+            type="text"
+          />
+          <input
+            id="password"
+            placeholder="Password"
+            class="input"
+            type="password"
+          />
         </div>
 
         <!-- Thông báo lỗi -->
-        <p class="error">Tên không được để trống.</p>
+        <p style="display: none" id="error" class="error">
+          Tên không được để trống.
+        </p>
 
         <!-- Phần chuyển hướng sang trang đăng nhập -->
         <div class="redirect-login">
@@ -39,5 +56,7 @@
         <p class="copyright">© 2025 - Rikkei Education</p>
       </form>
     </div>
+
+    <script src="../js/register.js"></script>
   </body>
 </html>
